@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Rezept-Bot</title>
+</head>
+<body style="margin:0;padding:0;font-family:Arial,sans-serif;">
+    <div style="max-width:100%;height:100vh;background:#f5f5f5;overflow:auto;">
+        <div style="background:linear-gradient(135deg,#43a047,#66bb6a);color:white;padding:20px;text-align:center;">
+            <div style="font-size:40px;margin-bottom:10px;">🧑‍🍳</div>
+            <h1 style="margin:0;font-size:24px;">Cookie</h1>
+            <p style="margin:5px 0;opacity:0.9;font-size:14px;">Nachhaltig kochen</p>
+        </div>
+        
+        <div style="padding:20px;">
+            <div style="background:white;padding:15px;border-radius:10px;margin-bottom:15px;box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+                <p style="margin:0;">Hallo! 👋 Ich bin Cookie, dein Koch-Bot für nachhaltige vegetarische Rezepte!</p>
+            </div>
+            
+            <div id="content" style="background:white;padding:20px;border-radius:10px;box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+                <h2 style="color:#43a047;font-size:18px;">Aktuelle Winterrezepte ❄️</h2>
+                
+                <div style="margin:20px 0;">
+                    <h3 style="color:#2c5530;font-size:16px;">🍲 Suppen</h3>
+                    <div style="border-left:3px solid #43a047;padding-left:15px;margin:10px 0;">
+                        <strong>Kürbiscremesuppe</strong><br>
+                        <span style="color:#666;font-size:14px;">⏱️ 40 Min | 💰 €</span><br>
+                        <a href="[chefkoch.de](https://www.chefkoch.de/rs/s0/kürbissuppe+vegetarisch/Rezepte.html)" 
+                           target="_blank" 
+                           style="display:inline-block;margin-top:5px;padding:5px 10px;background:#43a047;color:white;text-decoration:none;border-radius:5px;font-size:14px;">
+                           → Rezept ansehen
+                        </a>
+                    </div>
+                    
+                    <div style="border-left:3px solid #43a047;padding-left:15px;margin:10px 0;">
+                        <strong>Rote-Bete-Suppe</strong><br>
+                        <span style="color:#666;font-size:14px;">⏱️ 35 Min | 💰 €</span><br>
+                        <a href="[chefkoch.de](https://www.chefkoch.de/rs/s0/rote+bete+suppe+vegetarisch/Rezepte.html)" 
+                           target="_blank" 
+                           style="display:inline-block;margin-top:5px;padding:5px 10px;background:#43a047;color:white;text-decoration:none;border-radius:5px;font-size:14px;">
+                           → Rezept ansehen
+                        </a>
+                    </div>
+                </div>
+                
+                <div style="margin:20px 0;">
+                    <h3 style="color:#2c5530;font-size:16px;">🍽️ Hauptgerichte</h3>
+                    <div style="border-left:3px solid #43a047;padding-left:15px;margin:10px 0;">
+                        <strong>Wirsing-Kartoffel-Auflauf</strong><br>
+                        <span style="color:#666;font-size:14px;">⏱️ 55 Min | 💰 €</span><br>
+                        <a href="[chefkoch.de](https://www.chefkoch.de/rs/s0/wirsing+kartoffel+auflauf/Rezepte.html)" 
+                           target="_blank" 
+                           style="display:inline-block;margin-top:5px;padding:5px 10px;background:#43a047;color:white;text-decoration:none;border-radius:5px;font-size:14px;">
+                           → Rezept ansehen
+                        </a>
+                    </div>
+                    
+                    <div style="border-left:3px solid #43a047;padding-left:15px;margin:10px 0;">
+                        <strong>Wintergemüse-Curry</strong><br>
+                        <span style="color:#666;font-size:14px;">⏱️ 45 Min | 💰 €</span><br>
+                        <a href="[chefkoch.de](https://www.chefkoch.de/rs/s0/wintergemüse+curry+vegetarisch/Rezepte.html)" 
+                           target="_blank" 
+                           style="display:inline-block;margin-top:5px;padding:5px 10px;background:#43a047;color:white;text-decoration:none;border-radius:5px;font-size:14px;">
+                           → Rezept ansehen
+                        </a>
+                    </div>
+                </div>
+                
+                <div style="background:#fff3cd;border:1px solid #ffc107;padding:10px;border-radius:5px;margin-top:20px;">
+                    <strong style="color:#856404;">💡 Tipp:</strong> Alle Rezepte sind vegetarisch, regional und in unter 60 Minuten zubereitet!
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
